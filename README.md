@@ -1,20 +1,11 @@
-# Oro Odontologia Integrada — demonstração não oficial
+# Oro Odontologia Integrada
 
-Proposta visual independente em HTML, CSS e JavaScript. Abra `index.html` para visualizar. O botão de copiar depende da permissão do navegador para acessar a área de transferência.
+[Demonstração independente e não oficial](https://pedroseven-dev.github.io/oro-odontologia-demo/)
 
-## Publicar no GitHub Pages
+Abra index.html no navegador. A publicação no GitHub Pages usa a raiz da branch main. Envie os quatro arquivos index.html, styles.css, script.js e sorriso.jpg juntos para atualizar o site.
 
-1. Extraia o ZIP. Crie no GitHub um repositório, por exemplo `oro-odontologia-demo`. No plano gratuito, use um repositório público.
-2. Envie `index.html`, `styles.css`, `script.js` e este `README.md` à raiz da branch `main`. No GitHub, use **Add file → Upload files** e confirme o commit.
-3. Abra **Settings → Pages**. Em **Source**, escolha **Deploy from a branch**. Selecione **main** e **/(root)** e clique em **Save**.
-4. Aguarde a publicação. Abra o endereço exibido em **Settings → Pages**. Para o exemplo, será `https://SEU-USUARIO.github.io/oro-odontologia-demo/`.
+## Referência
 
-[Documentação oficial do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+A [página indicada pelo autor do projeto](https://sa-6bxwcl3qo74zjdhif2l7pc6h3q.goskip.app/hmijx4rtep3szoijx6vgnn35n4/) informa o número 321, os horários, o WhatsApp e os tratamentos apresentados. O endereço de atendimento divulgado difere da descrição sem número no [cadastro empresarial](https://cnpj.biz/17890540000190). A titularidade do WhatsApp não foi testada por mensagem.
 
-O HTML inclui `noindex` para pedir aos buscadores que não indexem a demonstração. Qualquer pessoa com acesso ao endereço público pode abrir a página.
-
-## Pesquisa de 7 de dezembro de 2026
-
-- [Solutudo](https://www.solutudo.com.br/empresas/go/goiania/odontologia/oro-odontologia-integrada-ltda-5212825) e [CNPJ Biz](https://cnpj.biz/17890540000190) coincidem no nome e no endereço cadastral na Avenida Armando de Godoy. O mapa busca a avenida e o bairro por texto, sem apontar uma entrada da clínica.
-- O [CNES de Goiânia](https://cnes2.datasus.gov.br/Lista_Es_Municipio.asp?NomeEstado=&VCodMunicipio=520870&VEstado=52) vincula o mesmo CNPJ ao nome Odonto Maia Odontologia Especializada. O endereço de atendimento atual e o canal direto de contato aguardam confirmação com a clínica.
-- Os campos marcados como “A confirmar” são espaços reservados. Para uma versão oficial, valide nome comercial, local de atendimento, contato, horários, equipe, serviços, registros e identidade visual diretamente com a clínica.
+A marca é uma proposta visual. O retrato ilustrativo foi gerado por IA e não representa paciente nem resultado de tratamento. A página pede aos buscadores que evitem a indexação. O contato abre o WhatsApp externo.

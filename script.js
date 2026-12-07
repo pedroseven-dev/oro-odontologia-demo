@@ -1,16 +1,14 @@
-const copyButton = document.querySelector('#copiar');
-const copyStatus = document.querySelector('#copia-status');
-const address = document.querySelector('address');
+const button = document.querySelector('#copy');
+const feedback = document.querySelector('[role="status"]');
 
 if (navigator.clipboard?.writeText) {
-  copyButton.hidden = false;
-  copyButton.addEventListener('click', async () => {
-    copyStatus.textContent = '';
+  button.hidden = false;
+  button.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText(address.innerText);
-      copyStatus.textContent = 'Endereço copiado.';
+      await navigator.clipboard.writeText(document.querySelector('address').innerText);
+      feedback.textContent = 'Endereço copiado.';
     } catch {
-      copyStatus.textContent = 'A cópia automática falhou. Você pode selecionar o endereço e copiá-lo.';
+      feedback.textContent = 'Selecione o endereço acima para copiar manualmente.';
     }
   });
 }

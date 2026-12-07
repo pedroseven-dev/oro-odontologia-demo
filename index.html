@@ -3,83 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#192b25">
-  <meta name="description" content="Demonstração independente de site para Oro Odontologia Integrada, Goiânia.">
-  <title>Oro Odontologia Integrada | Demonstração não oficial</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./script.js" defer></script>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#173e35">
+  <title>Oro Odontologia Integrada em Goiânia | Demonstração não oficial</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body id="inicio">
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-  <div class="notice">Demonstração não oficial</div>
-  <header class="wrap header">
-    <a class="brand" href="#inicio" aria-label="Oro Odontologia Integrada, início"><b>oro<span>.</span></b><span>ODONTOLOGIA<br>INTEGRADA</span></a>
-    <nav aria-label="Navegação principal">
-      <a href="#localizacao">Localização</a>
-      <a href="#demonstracao">Sobre a demo</a>
+  <div class="notice">Demonstração não oficial · <a href="#projeto">Sobre o projeto</a></div>
+  <header class="wrap">
+    <a class="logo" href="#inicio" aria-label="Oro Odontologia Integrada, início">oro<span>Odontologia<br>Integrada</span></a>
+    <nav aria-label="Principal">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#avaliacao">Avaliação</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Localização</a>
     </nav>
+    <a class="outline" href="#contato">Contato ↗</a>
   </header>
-  <main id="conteudo">
-    <section class="wrap hero" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="eyebrow">Setor Negrão de Lima · Goiânia</p>
-        <h1 id="titulo">Oro <em>Odontologia</em> Integrada</h1>
-        <a class="button" href="#localizacao">Ver endereço cadastral <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="art" aria-hidden="true">
-        <div class="arch arch-back"></div>
-        <div class="arch arch-front"></div>
-        <div class="orb"></div>
-        <div class="art-caption">Identidade visual conceitual</div>
-      </div>
-    </section>
-
-    <section class="wrap location" id="localizacao" aria-labelledby="local-titulo">
+  <main>
+    <section class="hero wrap">
       <div>
-        <p class="eyebrow">Goiânia · Goiás</p>
-        <h2 id="local-titulo">Localização</h2>
-        <p class="section-note">O local atual de atendimento aguarda confirmação da clínica.</p>
+        <p class="label">Negrão de Lima · Goiânia</p>
+        <h1>O cuidado<br>com o seu <em>sorriso.</em></h1>
+        <p class="intro">Na Oro Odontologia Integrada, a primeira consulta é para ouvir suas dúvidas, avaliar sua saúde bucal e conversar sobre as opções de tratamento.</p>
+        <a class="cta" href="https://wa.me/5562995223433">Agendar pelo WhatsApp <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="card">
-        <h3>Endereço cadastral</h3>
-        <address>Avenida Armando de Godoy, s/n<br>Quadra 04, lote 25<br>Setor Negrão de Lima, Goiânia – GO<br>CEP 74650-010</address>
-        <div class="actions">
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20Armando%20de%20Godoy%2C%20Setor%20Negr%C3%A3o%20de%20Lima%2C%20Goi%C3%A2nia%20GO%2C%2074650-010">Buscar avenida no mapa <span aria-hidden="true">↗</span></a>
-          <button id="copiar" type="button" hidden>Copiar endereço</button>
-        </div>
-        <p id="copia-status" class="status" role="status"></p>
-      </div>
+      <figure>
+        <img src="sorriso.jpg" alt="Retrato ilustrativo de uma mulher sorrindo" fetchpriority="high">
+        <figcaption>Imagem ilustrativa gerada por IA</figcaption>
+      </figure>
     </section>
-
-    <section class="about" id="demonstracao" aria-labelledby="demo-titulo">
-      <div class="wrap about-grid">
+    <section id="tratamentos" class="dark">
+      <div class="wrap split">
         <div>
-          <p class="eyebrow">Sobre a demonstração</p>
-          <h2 id="demo-titulo">Uma proposta visual independente</h2>
-          <p>O nome e o endereço cadastral foram consultados em fontes públicas. A composição visual foi criada para este projeto.</p>
-          <details>
-            <summary>Fontes consultadas</summary>
-            <ul>
-              <li><a href="https://www.solutudo.com.br/empresas/go/goiania/odontologia/oro-odontologia-integrada-ltda-5212825">Solutudo — nome e endereço cadastral</a></li>
-              <li><a href="https://cnpj.biz/17890540000190">CNPJ Biz — nome e endereço cadastral</a></li>
-              <li><a href="https://cnes2.datasus.gov.br/Lista_Es_Municipio.asp?NomeEstado=&amp;VCodMunicipio=520870&amp;VEstado=52">CNES — o mesmo CNPJ aparece como Odonto Maia Odontologia Especializada</a></li>
-            </ul>
+          <p class="label">Tratamentos</p>
+          <h2>Como podemos<br><em>ajudar?</em></h2>
+        </div>
+        <div>
+          <details open name="opcoes">
+            <summary>Implante dentário</summary>
+            <p>Para quem perdeu um ou mais dentes. A avaliação ajuda a entender se o implante é uma opção e quais etapas o caso exige.</p>
+          </details>
+          <details name="opcoes">
+            <summary>Reabilitação oral e protocolo</summary>
+            <p>Quando faltam vários dentes, a consulta permite discutir alternativas de prótese e planejar a recuperação da mastigação.</p>
+          </details>
+          <details name="opcoes">
+            <summary>Lentes de contato dental</summary>
+            <p>Facetas de porcelana podem alterar a forma e a cor dos dentes. A consulta é o momento de alinhar expectativas e conhecer os limites do procedimento.</p>
+          </details>
+          <details name="opcoes">
+            <summary>Tratamento de canal</summary>
+            <p>A endodontia trata a parte interna do dente. O dentista analisa os sintomas e os exames para avaliar se há indicação de tratamento.</p>
           </details>
         </div>
-        <div class="pending">
-          <h3>Dados a confirmar</h3>
-          <dl>
-            <div><dt>Contato e agendamento</dt><dd>A confirmar</dd></div>
-            <div><dt>Horário de atendimento</dt><dd>A confirmar</dd></div>
-            <div><dt>Equipe, serviços e registros profissionais</dt><dd>A confirmar</dd></div>
-          </dl>
+      </div>
+    </section>
+    <section id="avaliacao" class="wrap section">
+      <p class="label">Primeira consulta</p>
+      <h2>O que esperar da <em>avaliação</em></h2>
+      <ol>
+        <li><h3>Conversa inicial</h3><p>Conte o que trouxe você à clínica, seu histórico e o que gostaria de mudar.</p></li>
+        <li><h3>Exame clínico</h3><p>O dentista examina sua boca e verifica se precisa de radiografias ou outros exames.</p></li>
+        <li><h3>Plano por escrito</h3><p>Você recebe as alternativas, as etapas e os prazos estimados para decidir como seguir.</p></li>
+      </ol>
+    </section>
+    <section id="duvidas" class="wrap split">
+      <h2>Dúvidas <em>frequentes</em></h2>
+      <div>
+        <details><summary>Preciso levar exames?</summary><p>Se tiver radiografias ou receitas recentes, leve-as à consulta. A equipe orienta sobre exames adicionais.</p></details>
+        <details><summary>Quantas consultas vou precisar?</summary><p>Isso depende do tratamento. Após a avaliação, você recebe uma estimativa das etapas e dos retornos.</p></details>
+        <details><summary>Preciso começar no mesmo dia?</summary><p>Você pode analisar o plano, tirar dúvidas e decidir quando iniciar o tratamento.</p></details>
+      </div>
+    </section>
+    <section class="dark" id="contato">
+      <div class="wrap split">
+        <div>
+          <p class="label">Contato e localização</p>
+          <h2>Agende sua <em>avaliação</em></h2>
+          <a class="cta" href="https://wa.me/5562995223433">WhatsApp · (62) 99522-3433 ↗</a>
+          <small>O link abre uma conversa com a clínica. A equipe confirma o horário.</small>
+        </div>
+        <div>
+          <h3>Horários</h3>
+          <p>Segunda a sexta, das 8h às 18h<br>Sábado com agendamento</p>
+          <h3>Endereço</h3>
+          <address>Avenida Armando de Godoy, 321<br>Setor Negrão de Lima, Goiânia – GO</address>
+          <div class="links">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Armando+de+Godoy+321+Setor+Negr%C3%A3o+de+Lima+Goi%C3%A2nia+GO">Abrir no mapa ↗</a>
+            <button hidden id="copy">Copiar endereço</button>
+          </div>
+          <small role="status"></small>
         </div>
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <p>Oro Odontologia Integrada · Demonstração não oficial</p>
+  <footer class="wrap" id="projeto">
+    <div><strong>Demonstração independente e não oficial</strong>
+      <p>Identidade visual conceitual. Informações de atendimento e tratamentos conforme a <a href="https://sa-6bxwcl3qo74zjdhif2l7pc6h3q.goskip.app/hmijx4rtep3szoijx6vgnn35n4/#contato">página de referência da Oro</a>.</p>
+    </div>
     <a href="#inicio">Voltar ao topo ↑</a>
   </footer>
 </body>
