@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#173e35">
   <title>Oro Odontologia Integrada em Goiânia | Demonstração não oficial</title>
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script defer src="script.js?v=2"></script>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script defer src="script.js?v=5"></script>
 </head>
 <body id="inicio">
   <div class="notice">Demonstração não oficial · <a href="#projeto">Sobre o projeto</a></div>
@@ -28,11 +28,11 @@
         <p class="label">Negrão de Lima · Goiânia</p>
         <h1>O cuidado<br>com o seu <em>sorriso.</em></h1>
         <p class="intro">Na Oro Odontologia Integrada, a primeira consulta é para ouvir suas dúvidas, avaliar sua saúde bucal e conversar sobre as opções de tratamento.</p>
-        <a class="cta" href="https://wa.me/5562995223433">Agendar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="cta" href="#agendamento">Agendar avaliação <span aria-hidden="true">↗</span></a>
       </div>
-      <figure>
-        <img src="sorriso.jpg" alt="Retrato ilustrativo de uma mulher sorrindo" fetchpriority="high">
-        <figcaption>Imagem ilustrativa gerada por IA</figcaption>
+      <figure class="hero-photo">
+        <img src="https://drive.google.com/thumbnail?id=1J6nI-ig6I-MANcTjLiqCLWfT6BoJv3DN&amp;sz=w1600" alt="Dra. Marcelle Arianne e Dr. Pedro Henrique Fernandes no consultório da Oro" width="1600" height="1200" fetchpriority="high">
+        <figcaption>Consultório da Oro Odontologia Integrada, em Goiânia.<br>Responsável técnico: Dr. Pedro Henrique Fernandes — CRO-GO 17560 · Dra. Marcelle Arianne — CRO-GO 13348</figcaption>
       </figure>
     </section>
     <section id="tratamentos" class="dark">
@@ -104,6 +104,37 @@
         </article>
       </div>
     </section>
+    <section id="agendamento" class="wrap split booking" aria-labelledby="agendamento-titulo">
+      <div>
+        <p class="label">Agendamento</p>
+        <h2 id="agendamento-titulo">Solicite uma <em>avaliação</em></h2>
+        <p>Preencha o formulário para preparar uma mensagem. Revise e envie pelo WhatsApp. A equipe confirma a data e o horário.</p>
+      </div>
+      <form id="booking-form" hidden>
+        <label for="booking-name">Nome completo</label>
+        <input id="booking-name" name="nome" autocomplete="name" required maxlength="100">
+
+        <label for="booking-phone">WhatsApp com DDD</label>
+        <input id="booking-phone" name="telefone" type="tel" autocomplete="tel" required maxlength="24" placeholder="(62) 99999-9999">
+
+        <label for="booking-treatment">Procedimento de interesse</label>
+        <select id="booking-treatment" name="procedimento" required>
+          <option value="">Selecione uma opção</option>
+          <option>Implante dentário</option>
+          <option>Protocolo e reabilitação oral</option>
+          <option>Lentes de contato dental</option>
+          <option>Tratamento de canal</option>
+          <option>Ainda não sei</option>
+        </select>
+
+        <label for="booking-notes">Mensagem (opcional)</label>
+        <textarea id="booking-notes" name="mensagem" rows="3" maxlength="300" aria-describedby="booking-hint"></textarea>
+        <small id="booking-hint">Use este campo para indicar sua disponibilidade. Evite incluir detalhes de saúde.</small>
+
+        <button class="cta" type="submit">Continuar no WhatsApp ↗</button>
+      </form>
+      <noscript><p><a href="https://wa.me/5562995223433">Solicitar avaliação pelo WhatsApp</a></p></noscript>
+    </section>
     <section class="dark" id="contato">
       <div class="wrap split">
         <div>
@@ -141,6 +172,7 @@
   </footer>
 </body>
 </html>
+
 
 
 

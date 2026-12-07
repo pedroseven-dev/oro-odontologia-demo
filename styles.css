@@ -79,3 +79,17 @@ footer p { margin: 4px 0; }
 @media (max-width: 750px) {
   .social-grid { grid-template-columns: 1fr; }
 }
+
+.hero-photo img { height: auto; aspect-ratio: 4 / 3; border-radius: 12px; }
+.hero-photo figcaption { position: static; padding: 0; margin-top: 10px; background: none; color: #415b51; font-size: .75rem; }
+.booking { border-top: 1px solid #173e3540; }
+.booking > div > p:last-child { max-width: 42ch; }
+#booking-form { padding: clamp(18px, 4vw, 32px); background: white; border: 1px solid #173e3540; border-radius: 12px; }
+#booking-form label { display: block; margin-bottom: 6px; font-weight: 650; }
+#booking-form input, #booking-form select, #booking-form textarea {
+  width: 100%; margin-bottom: 16px; padding: 10px 12px; border: 1px solid #173e3575;
+  border-radius: 6px; background: white; color: var(--ink); font: inherit;
+}
+#booking-form textarea { margin-bottom: 0; resize: vertical; }
+#booking-form small { margin-top: 2px; }
+#booking-form .cta { margin-top: 20px; }
