@@ -70,3 +70,12 @@ footer p { margin: 4px 0; }
 .map-panel { padding-bottom: clamp(45px, 6vw, 85px); }
 .map-panel p { margin: 8px 0 18px; }
 .map-panel iframe { display: block; width: 100%; height: clamp(340px, 52vw, 440px); border: 0; border-radius: 12px; background: var(--sage); }
+
+#galeria { border-top: 1px solid #173e3540; }
+.social-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 5vw, 54px); margin-top: 36px; }
+.social-post { width: 100%; max-width: 480px; }
+.social-post iframe { display: block; width: 100%; height: clamp(460px, 145vw, 650px); margin: 16px 0 12px; border: 1px solid #173e3540; border-radius: 12px; background: white; }
+.social-post .social-reel { height: clamp(520px, 175vw, 790px); }
+@media (max-width: 750px) {
+  .social-grid { grid-template-columns: 1fr; }
+}
