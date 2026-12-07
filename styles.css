@@ -61,3 +61,12 @@ footer p { margin: 4px 0; }
   .outline { padding: 8px 14px; }
   .links { gap: 16px; }
 }
+
+#equipe { border-top: 1px solid #173e3540; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 18px; margin-top: 32px; }
+.team-card { border: 1px solid #173e3540; border-radius: 12px; padding: clamp(18px, 3vw, 32px); }
+.team-card p { margin: 10px 0 0; color: var(--accent); font-weight: 650; }
+#contato .split { padding-bottom: 36px; }
+.map-panel { padding-bottom: clamp(45px, 6vw, 85px); }
+.map-panel p { margin: 8px 0 18px; }
+.map-panel iframe { display: block; width: 100%; height: clamp(340px, 52vw, 440px); border: 0; border-radius: 12px; background: var(--sage); }
